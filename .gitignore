@@ -1,0 +1,14 @@
+node_modules
+.turbo
+dist
+build
+.next
+.svelte-kit
+.env
+.env.local
+.env.*.local
+bun.lockb
+.DS_Store
+*.log
+*.tsbuildinfo
+coverage

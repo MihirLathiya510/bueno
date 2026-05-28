@@ -1,0 +1,11 @@
+node_modules
+.turbo
+dist
+build
+.next
+.svelte-kit
+.git
+.env
+.env.local
+*.log
+coverage

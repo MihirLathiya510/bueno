@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "API",
+  "extends": "./base.json",
+  "compilerOptions": {
+    "types": ["bun-types"],
+    "lib": ["ES2022"],
+    "jsx": "react-jsx"
+  }
+}

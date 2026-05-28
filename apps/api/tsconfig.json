@@ -1,0 +1,4 @@
+{
+  "extends": "../../tooling/tsconfig/api.json",
+  "include": ["app.ts", "bun.ts", "deno.ts", "src/**/*"]
+}
